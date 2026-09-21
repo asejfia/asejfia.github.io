@@ -4,255 +4,122 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Publications – Adriana Sejfia</title>
-  <style>
-    /* body {
-      margin: 0;
-      font-family: 'HelveticaNeueW01-45Ligh', "Helvetica Neue", HelveticaNeue, Helvetica, sans-serif;
-      line-height: 1.6;
-      display: flex;
-      flex-direction: row;
-    } */
-    body {
-        margin: 0;
-        font-family:'HelveticaNeueW01-45Ligh',"Helvetica Neue" , HelveticaNeue , Helvetica , sans-serif;
-        line-height: 1.6;
-        display: flex;
-        flex-direction: row;
-        font-size: 16px;
-        font-weight: 400;
-        font-style:normal;
-        color:#615445;
-      }
-    .sidebar { /* same styles as main page sidebar */ }
-    .main-content {
-      margin-left: 270px;
-      flex: 1;
-      padding: 20px;
-    }
-    #title{
-      font-size: 200%;
-      font-weight: 200;
-      font-family: helvetica neue;
-      font-weight: lighter;
-      display: flex;
-    }
-    .menu {
-        display: flex;
-        justify-content: center;
-        /* background-color: #eaeaea; */
-        padding: 10px 0;
-        /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
-        position: sticky;
-        top: 0;
-        z-index: 10;
-    }
-
-    .menu a {
-        margin: 0 15px;
-        font-size: 1em;
-        font-weight: bold;
-
-    }
-    .menu a { /* same link styling */ }
-    a {
-        color: #B51700;
-        text-decoration: none;
-        cursor: pointer;
-    }
-
-    a:hover {
-        text-decoration: underline;
-    }
-    .pub-list {
-      list-style: none;
-      padding: 0;
-    }
-    .pub-list li {
-      margin-bottom: 1.5em;
-    }
-    .pub-citation {
-      margin: 0;
-      line-height: 1.4;
-    }
-    .pub-citation .name {
-      font-weight: bold;
-    }
-
-    .pub-link a {
-      color: #ff0000;
-      text-decoration: none;
-    }
-    .pub-link a:hover {
-      text-decoration: underline;
-    }
-    @media (max-width: 768px) {
-        .sidebar-toggle {
-            display: block;
-        }
-
-        .sidebar {
-            display: none;
-            position: fixed;
-            z-index: 999;
-            background-color: #f8f8f8;
-            width: 250px;
-            height: 100%;
-            overflow-y: auto;
-            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
-        }
-
-        .sidebar.show {
-            display: block;
-        }
-
-        .main-content {
-            margin-left: 0 !important;
-        }
-
-        .menu {
-            flex-direction: row; /* stays horizontal */
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            background-color: #fff; /* white background */
-            border-radius: 6px;
-            padding: 10px 10px;
-            margin: 10px;
-        }
-
-        .menu a {
-            margin: 6px 10px;
-            font-size: 0.9em;
-        }
-    }
-    @media (max-width: 480px) {
-        .sidebar {
-            display: none;
-        }
-
-        .main-content {
-            margin-left: 0;
-        }
-
-        .menu a {
-            font-size: 0.8em;
-        }
-        .news-box {
-       margin-top: 2em;
-   }
- }
-  </style>
+  <meta name="description" content="Publications by Adriana Sejfia, School of Informatics, University of Edinburgh.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <div class="sidebar">
-    <!-- include profile, nav, contact -->
-  </div>
 
-  <div class="main-content">
-    <div class="menu">
-          <a href="index.html">home </a>
-          |
-          <a href="publications.html">publications </a>
-          |
-          <a href="teaching.html">teaching</a>
-          |
-          <a href="contact.html">contact</a>
+  <main class="main" id="main">
 
-    </div>
+    <h1 class="page-title">publications</h1>
 
-    <h3 id="title">publications</h3>
-    This is a reverse chronological list of my publications. For more details, please refer to my
-    <a href="https://scholar.google.com/citations?user=l4fa4fwAAAAJ&hl=en"> Google Scholar</a>.
+    <p class="lede">
+      A reverse chronological list of my publications. For more details, please refer to my
+      <a href="https://scholar.google.com/citations?user=l4fa4fwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+    </p>
+
     <ul class="pub-list">
-      <li>
-        <p class="pub-citation">
-          <span class="name">Adriana&nbsp;Sejfia</span>, Satyaki Das, Saad Shafiq, and Nenad Medvidović. 2024. “Toward Improved Deep Learning‑based Vulnerability Detection.”
-        </br>
-          In the International Conference on Software Engineering (ICSE'24), Lisbon. DOI: 10.1145/3597503.3608141.
-          <p class="pub-link">
-            <a href="https://doi.org/10.1145/3597503.3608141" target="_blank">[View Paper]</a>
-          </p>
-        </p>
 
-      </li>
-      <!-- ICSE 2022 -->
       <li>
         <p class="pub-citation">
-          <span class="name">Adriana&nbsp;Sejfia</span> and Max Schäfer. 2022. “Practical Automated Detection of Malicious npm Packages.”
-        </br>
-          In the International Conference on Software Engineering (ICSE'22), Pittsburgh.
-          <p class="pub-link">
-            <a href="https://arxiv.org/abs/2202.13953" target="_blank">[View Paper]</a>
-          </p>
+          <span class="pub-authors"><span class="me">Adriana&nbsp;Sejfia</span>, Satyaki Das, Saad Shafiq, and Nenad Medvidović.</span>
+          “Toward Improved Deep Learning-based Vulnerability Detection.”
+          <span class="pub-venue">International Conference on Software Engineering (ICSE&nbsp;’24), Lisbon, 2024.</span>
+        </p>
+        <p class="pub-links">
+          <a href="https://doi.org/10.1145/3597503.3608141" target="_blank" rel="noopener">paper</a>
         </p>
       </li>
-      <!-- ESEC/FSE 2021 -->
+
       <li>
         <p class="pub-citation">
-          <span class="name">Adriana&nbsp;Sejfia</span>, Yixue Zhao, and Nenad Medvidović. 2021. “Identifying Casualty Changes in Software Patches.”
-        </br>
-          In the International Conference on the Foundations of Software Engineering (ESEC/FSE’21).
+          <span class="pub-authors"><span class="me">Adriana&nbsp;Sejfia</span> and Max Schäfer.</span>
+          “Practical Automated Detection of Malicious npm Packages.”
+          <span class="pub-venue">International Conference on Software Engineering (ICSE&nbsp;’22), Pittsburgh, 2022.</span>
         </p>
-        <p class="pub-link">
-          <a href="https://doi.org/10.1145/3468264.3468624" target="_blank">[View Paper]</a>
+        <p class="pub-links">
+          <a href="https://arxiv.org/abs/2202.13953" target="_blank" rel="noopener">paper</a>
         </p>
       </li>
-      <!-- MobileSoft 2021 -->
+
       <li>
         <p class="pub-citation">
-          Yixue Zhao, Shuo Yin, <span class="name">Adriana&nbsp;Sejfia</span>, Marcelo Schmitt Laser, Haoyu Wang, and Nenad Medvidović. 2021. “Assessing the Feasibility of Web‑Request Prediction Models on Mobile Platforms.”
-        </br>
-          In the International Conference on Mobile Software Engineering and Systems (MobileSoft’21).
+          <span class="pub-authors"><span class="me">Adriana&nbsp;Sejfia</span>, Yixue Zhao, and Nenad Medvidović.</span>
+          “Identifying Casualty Changes in Software Patches.”
+          <span class="pub-venue">Symposium on the Foundations of Software Engineering (ESEC/FSE&nbsp;’21), 2021.</span>
+        </p>
+        <p class="pub-links">
+          <a href="https://doi.org/10.1145/3468264.3468624" target="_blank" rel="noopener">paper</a>
         </p>
       </li>
-      <!-- ICSA 2020 -->
+
       <li>
         <p class="pub-citation">
-          <span class="name">Adriana&nbsp;Sejfia</span> and Nenad Medvidović. 2020. “Strategies for Pattern‑Based Detection of Architecturally‑Relevant Software Vulnerabilities.”
-          In the International Conference on Software Architecture (ICSA’20).
+          <span class="pub-authors">Yixue Zhao, Shuo Yin, <span class="me">Adriana&nbsp;Sejfia</span>, Marcelo Schmitt Laser, Haoyu Wang, and Nenad Medvidović.</span>
+          “Assessing the Feasibility of Web-Request Prediction Models on Mobile Platforms.”
+          <span class="pub-venue">International Conference on Mobile Software Engineering and Systems (MobileSoft&nbsp;’21), 2021.</span>
         </p>
       </li>
-      <!-- ESEC/FSE 2020 -->
+
       <li>
         <p class="pub-citation">
-          Yixue Zhao, Justin Chen, <span class="name">Adriana&nbsp;Sejfia</span>, Marcelo Schmitt Laser, Jie Zhang, Federica Sarro, Mark Harman, and Nenad Medvidović. 2020. “FrUITeR – A Framework for Evaluating UI Test Reuse.”
-        </br>
-          In the International Conference on the Foundations of Software Engineering (ESEC/FSE’20)
+          <span class="pub-authors"><span class="me">Adriana&nbsp;Sejfia</span> and Nenad Medvidović.</span>
+          “Strategies for Pattern-Based Detection of Architecturally-Relevant Software Vulnerabilities.”
+          <span class="pub-venue">International Conference on Software Architecture (ICSA&nbsp;’20), 2020.</span>
         </p>
       </li>
-      <!-- ESEC/FSE 2019 -->
+
       <li>
         <p class="pub-citation">
-          Joanna C.S. Santos, <span class="name">Adriana&nbsp;Sejfia</span>, Taylor Corrello, Smruthi Gadenkanahalli, and Mehdi Mirakhorli. 2019. “Achilles’ Heel of Plug‑and‑Play Software Architectures: A Grounded Theory Based Approach.”
-        </br>
-          In the International Conference on the Foundations of Software Engineering (ESEC/FSE’19). DOI: 10.1145/3338906.3338969.
+          <span class="pub-authors">Yixue Zhao, Justin Chen, <span class="me">Adriana&nbsp;Sejfia</span>, Marcelo Schmitt Laser, Jie Zhang, Federica Sarro, Mark Harman, and Nenad Medvidović.</span>
+          “FrUITeR: A Framework for Evaluating UI Test Reuse.”
+          <span class="pub-venue">Symposium on the Foundations of Software Engineering (ESEC/FSE&nbsp;’20), 2020.</span>
         </p>
       </li>
-      <!-- ECASE workshop 2019 -->
+
       <li>
         <p class="pub-citation">
-          <span class="name">Adriana Sejfia</span>. 2019. “A Pilot Study on Architecture and Vulnerabilities: Lessons Learned.”
-        </br>
-          In the Workshop on Establishing a Community-Wide Infrastructure for Architecture-Based Software Engineering (ECASE'19).
+          <span class="pub-authors">Joanna C. S. Santos, <span class="me">Adriana&nbsp;Sejfia</span>, Taylor Corrello, Smruthi Gadenkanahalli, and Mehdi Mirakhorli.</span>
+          “Achilles’ Heel of Plug-and-Play Software Architectures: A Grounded Theory Based Approach.”
+          <span class="pub-venue">Symposium on the Foundations of Software Engineering (ESEC/FSE&nbsp;’19), 2019.</span>
+        </p>
+        <p class="pub-links">
+          <a href="https://doi.org/10.1145/3338906.3338969" target="_blank" rel="noopener">paper</a>
         </p>
       </li>
-      <!-- JSS journal 2018 -->
+
       <li>
         <p class="pub-citation">
-          Joanna C.S. Santos, Katy Tarrit, <span class="name">Adriana&nbsp;Sejfia</span>, Mehdi Mirakhorli, and Matthias Galster. 2018. “An Empirical Study of Tactical Vulnerabilities.”
-        </br>
-          In the Journal of Systems and Software (JSS'18). DOI: 10.1016/j.jss.2018.10.030.
+          <span class="pub-authors"><span class="me">Adriana&nbsp;Sejfia</span>.</span>
+          “A Pilot Study on Architecture and Vulnerabilities: Lessons Learned.”
+          <span class="pub-venue">Workshop on Establishing a Community-Wide Infrastructure for Architecture-Based Software Engineering (ECASE&nbsp;’19), 2019.</span>
         </p>
       </li>
-      <!-- ICSA 2017 -->
+
       <li>
         <p class="pub-citation">
-          Joanna C.S. Santos, Anthony Peruma, Mehdi Mirakhorli, Matthias Galster, Jairo Veloz Vidal, and <span class="name">Adriana&nbsp;Sejfia</span>. 2017. “Understanding Software Vulnerabilities Related to Architectural Security Tactics: An Empirical Investigation of Chromium, PHP and Thunderbird.”
-        </br>
-          In the International Conference on Software Architecture (ICSA'17). (Best Paper Award)
+          <span class="pub-authors">Joanna C. S. Santos, Katy Tarrit, <span class="me">Adriana&nbsp;Sejfia</span>, Mehdi Mirakhorli, and Matthias Galster.</span>
+          “An Empirical Study of Tactical Vulnerabilities.”
+          <span class="pub-venue">Journal of Systems and Software (JSS), 2018.</span>
+        </p>
+        <p class="pub-links">
+          <a href="https://doi.org/10.1016/j.jss.2018.10.030" target="_blank" rel="noopener">paper</a>
         </p>
       </li>
+
+      <li>
+        <p class="pub-citation">
+          <span class="pub-authors">Joanna C. S. Santos, Anthony Peruma, Mehdi Mirakhorli, Matthias Galster, Jairo Veloz Vidal, and <span class="me">Adriana&nbsp;Sejfia</span>.</span>
+          “Understanding Software Vulnerabilities Related to Architectural Security Tactics: An Empirical Investigation of Chromium, PHP and Thunderbird.”
+          <span class="pub-venue">International Conference on Software Architecture (ICSA&nbsp;’17), 2017.<span class="pub-award">Best Paper Award</span></span>
+        </p>
+      </li>
+
     </ul>
-  </div>
+
+  </main>
+
 </body>
 </html>

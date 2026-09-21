@@ -1,438 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Adriana Sejfia</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <style>
-
-
-
-        body {
-            margin: 0;
-            font-family:'HelveticaNeueW01-45Ligh',"Helvetica Neue" , HelveticaNeue , Helvetica , sans-serif;
-            line-height: 1.6;
-            display: flex;
-            flex-direction: row;
-            font-size: 16px;
-          	font-weight: 400;
-          	font-style:normal;
-          	color:#615445;
-          }
-        /* } {
-            margin: 0;
-            font-family:'Merriweather', serif;
-            line-height: 1.6;
-            display: flex;
-            flex-direction: row;
-        } */
-
-        a {
-            color: #B51700;
-            text-decoration: none;
-            cursor: pointer;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-        /* a{
-          color: #ff0000;
-          text-decoration: none;
-          cursor:pointer
-        }
-
-        a:focus,a:hover{color:#640d00} */
-        .name{
-            font-size: 200%;
-            font-weight: 200;
-            font-family: helvetica neue;
-            font-weight: lighter;
-            display: flex;
-            justify-content: center;
-            /* background-color: #eaeaea; */
-            padding: -10px 0;
-            /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-
-        #title{
-          font-size: 200%;
-          font-weight: 200;
-          font-family: helvetica neue;
-          font-weight: lighter;
-          display: flex;
-        }
-
-        .info{
-            /* font-size: 200%; */
-            font-weight: 200;
-            font-family: helvetica neue;
-            font-weight: light;
-            display: flex;
-            justify-content: center;
-            /* background-color: #eaeaea; */
-            padding: -10px 0;
-            /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-
-        .sidebar {
-            background-color: #f8f8f8;
-            width: 250px;
-            padding: 20px;
-            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
-            position: fixed;
-            height: 100%;
-            overflow-y: auto;
-        }
-
-        .sidebar h2 {
-            font-size: 1.5em;
-            margin-bottom: 1em;
-        }
-
-        .sidebar img {
-                width: 200px;
-                height: 200px;
-                border-radius: 50%;
-                display: block;
-                margin: 0 auto 1em auto;
-            } {
-                width: 100px;
-                height: 100px;
-                border-radius: 50%;
-                display: block;
-                margin: 0 auto 1em auto;
-            }
-
-        .sidebar .contact {
-            margin-top: 1em;
-        }
-
-        .sidebar .contact ul {
-            list-style: none;
-            padding: 0;
-            display: flex;
-            justify-content: space-around;
-        }
-
-        .sidebar .contact ul li {
-            margin: 0;
-        }
-
-        .sidebar .contact ul li a {
-            font-size: 1.2em;
-        }
-
-        .sidebar ul {
-            list-style: none;
-            padding: 0;
-        }
-
-        .sidebar ul li {
-            margin: 4px 0;
-        }
-
-        /* Mobile Sidebar Toggle */
-.sidebar-toggle {
-    display: none;
-    position: fixed;
-    top: 10px;
-    left: 10px;
-    background: #f8f8f8;
-    border: none;
-    padding: 8px 12px;
-    font-size: 1.2em;
-    z-index: 1000;
-    border-radius: 4px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
-}
-
-@media (max-width: 768px) {
-    .sidebar-toggle {
-        display: block;
-    }
-
-    .sidebar {
-        display: none;
-        position: fixed;
-        z-index: 999;
-        background-color: #f8f8f8;
-        width: 250px;
-        height: 100%;
-        overflow-y: auto;
-        box-shadow: 2px 0 5px rgba(0,0,0,0.1);
-    }
-
-    .sidebar.show {
-        display: block;
-    }
-
-    .main-content {
-        margin-left: 0 !important;
-    }
-
-    .menu {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .menu a {
-        margin: 5px 0;
-    }
-}
-
-
-        .main-content {
-            margin-left: 270px;
-            flex: 1;
-            padding: 20px;
-        }
-
-        .menu {
-            display: flex;
-            justify-content: center;
-            /* background-color: #eaeaea; */
-            padding: 10px 0;
-            /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-
-        .menu a {
-            margin: 0 15px;
-            font-size: 1em;
-            font-weight: bold;
-
-        }
-
-        /* .menu a:hover {
-            color: #007acc;
-        } */
-
-        .bio {
-          margin-left: 20px;
-          flex: 1;
-          padding: 20px;
-        }
-
-        .team {
-          margin-left: 20px;
-          flex: 1;
-          padding: 20px;
-        }
-
-        .name {
-          margin-left: 480px;
-        }
-
-        h3 {
-            margin-bottom: 0.1em; /* or a smaller value like 0.3em or even 0 */
-        }
-
-        @media (max-width: 768px) {
-            .sidebar-toggle {
-                display: block;
-            }
-
-            .sidebar {
-                display: none;
-                position: fixed;
-                z-index: 999;
-                background-color: #f8f8f8;
-                width: 250px;
-                height: 100%;
-                overflow-y: auto;
-                box-shadow: 2px 0 5px rgba(0,0,0,0.1);
-            }
-
-            .sidebar.show {
-                display: block;
-            }
-
-            .main-content {
-                margin-left: 0 !important;
-            }
-
-            .menu {
-                flex-direction: row; /* stays horizontal */
-                flex-wrap: wrap;
-                justify-content: center;
-                align-items: center;
-                background-color: #fff; /* white background */
-                border-radius: 6px;
-                padding: 10px 10px;
-                margin: 10px;
-            }
-
-            .menu a {
-                margin: 6px 10px;
-                font-size: 0.9em;
-            }
-        }
-
-
-        @media (max-width: 480px) {
-            .sidebar {
-                display: none;
-            }
-
-            .main-content {
-                margin-left: 0;
-            }
-
-            .menu a {
-                font-size: 0.8em;
-            }
-            .news-box {
-           margin-top: 2em;
-       }
-     }
-
-       .news-item {
-           margin-bottom: 1em;
-           padding: 0.5em;
-       }
-
-       .news-date {
-           font-weight: 700;
-           text-align: left;
-           color: #555;
-           font-size: 0.85em;
-           margin-bottom: 4px;
-           text-transform: uppercase;
-           letter-spacing: 0.8px;
-       }
-
-       .news-text {
-           text-align: left;
-       }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Adriana Sejfia</title>
+  <meta name="description" content="Adriana Sejfia is an Assistant Professor at the School of Informatics, University of Edinburgh, working on software engineering and security.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
 </head>
-<script>
-  function toggleSidebar() {
-    const sidebar = document.querySelector('.sidebar');
-    sidebar.classList.toggle('show');
-  }
-</script>
-
 <body>
-  <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
 
-    <div class="sidebar">
-        <img src="profile-pic.png" alt="Profile Picture">
-        <!-- <h2>About Me</h2> -->
-        <!-- <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Research</a></li>
-            <li><a href="#">Publications</a></li>
-            <li><a href="#">Teaching</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul> -->
-        <div class="info">
-          <ul>
-            <li> Adriana Sejfia </li>
-            <li> Assistant Professor </li>
-            <li> School of Informatics </li>
-            <li> University of Edinburgh </li>
-          </ul>
-        </div>
+  <main class="main" id="main">
 
-        <div class="contact">
-            <ul>
-                <li><a href="mailto:asejfia@ed.ac.uk" title="Email"><i class="fas fa-envelope"></i></a></li>
-                <li><a href="https://bsky.app/profile/adrianasejfia.bsky.social" title="Bluesky" target="_blank"><i class="fas fa-globe"></i></a></li>
-                <li><a href="cv.pdf" title="CV" target="_blank"><i class="fa-regular fa-file"></i></a></li>
-                <li><a href="https://scholar.google.com/citations?user=l4fa4fwAAAAJ&hl=en" title="Google Scholar" target="_blank"><i class="fab fa-google-scholar"></i></a></li>
-                <li><a href="https://www.linkedin.com/in/adriana-sejfia/" title="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a></li>
-                <li><a href="https://github.com/asejfia" title="Github" target="_blank"><i class="fab fa-github"></i></a></li>
-            </ul>
-        </div>
-        <h3 id="title"> news </h3>
-                      <div class="news-item">
-                <div class="news-date">July 2026</div>
-                <div class="news-text"> Gave a keynote speech at the <a href="https://demessai.github.io/"> DeMeSSAI'26 Workshop</a>, collocated with Euro S&P, on the importance of data for vulnerability detection.</div>
-            </div>
-                  <div class="news-item">
-                <div class="news-date">Jun 2026</div>
-                <div class="news-text"> Awarded an <a href="https://www.amazon.science/research-awards/latest-news/fall-2025-amazon-research-awards-recipients-announced">Amazon Research Award</a>.</div>
-            </div>
-          <div class="news-item">
-                <div class="news-date">Oct 2025</div>
-                <div class="news-text"> Awarded a <a href="https://informatics.ed.ac.uk/news/latest-news/dr-adriana-sejfia-awarded-royal-academy-of-engineering-research-fellowship">Royal Academy of Engineering Research Fellowship</a>.</div>
-            </div>
-        <div class="news-item">
-                <div class="news-date">Jun 2025</div>
-                <div class="news-text">Awarded a Google Research Scholar Award.</div>
-            </div>
-    </div>
+    <h1 class="page-title">about me</h1>
 
-    <div class="main-content">
-        <!-- <div class="name">
-            <p> <b> adriana sejfia </b> </p>
-        </div> -->
-        <div class="menu">
-            <a href="#">home </a>
-            |
-            <a href="publications.html">publications </a>
-            |
-            <a href="teaching.html">teaching</a>
-            |
-            <a href="contact.html">contact</a>
-        </div>
+    <p>
+      I am an Assistant Professor (Lecturer, in the UK system) at the School of Informatics,
+      University of Edinburgh, where I am a member of the
+      Institute for Computing Systems Architecture (ICSA).
+      Previously, I completed my PhD in Computer Science at the University of Southern California,
+      advised by Professor Nenad Medvidović in the Software Architecture Research Group.
+      During my PhD, my research was generously supported by the Google PhD Fellowship.
+    </p>
 
-        <div class="bio">
-            <h3 id="title"> about me</h3>
-            <p> I am an Assistant Professor (Lecturer, in the UK system) at the School of Informatics, University of Edinburgh.
-              Within the School, I am a member of the Institute for Computing Systems Architecture (ICSA).
-              Previously, I completed my PhD in Computer Science at the University of Southern California,
-              where I was advised by Professor Nenad Medvidović, at the Software Architecture Research Group.
-              During my PhD, my research was generously supported by the Google PhD Fellowship.
+    <p>
+      My research interests lie primarily in software engineering. Specifically, I aim to help
+      developers with their security tasks by learning from past security issues and their fixes.
+      To that end, I make use of program analysis and machine learning to generate actionable
+      security-related insights.
+    </p>
 
-            </br>
-            </br>
+    <p>
+      Outside of work, I enjoy reading, hiking, learning new languages (currently working on
+      Catalan), and spending time with my dog.
+    </p>
 
-              My research interests lie primarily in the field of software engineering. Specifically, I aim to help developers
-              with their security tasks by learning from past security issues and their fixes. To that end, I make use of
-              program analysis and machine learning to generate actionable security-related insights.
+    <h2>team</h2>
 
-            </br>
-            </br>
-              Outside of work, I enjoy reading, hiking, learning new languages (currently working on Catalan), and spending time
-              with my dog.
+    <p>I am fortunate to work with a great team of PhD students and researchers.</p>
 
-            </p>
-        </div>
+    <ul>
+      <li><a href="https://mingscai.github.io/">Mingsheng Cai</a> — PhD student</li>
+      <li>Robin Campbell-Parker — undergraduate intern</li>
+      <li>Gehana Spoorty Kodeboyina — undergraduate intern</li>
+    </ul>
 
-        <div class="team">
-          <h3 id="title"> team </h3>
+    <p>
+      I am always seeking bright, motivated PhD students to work with me on the topics above.
+      Please <a href="contact.html">get in touch</a> if you are interested.
+    </p>
 
-          I am fortunate to work with a great team of PhD students and researchers.
+    <h2>alumni</h2>
 
-          <ul>
-              <li> Robin Campbell-Parker (UG intern) </li>
-              <li> Gehana Spoorty Kodeboyina (UG intern) </li>
-              <li> <a href="https://mingscai.github.io/"> Mingsheng Cai (PhD student) </a> </li>
-              
-          </ul>
-                      I am also always seeking bright, motivated PhD students to work with me on the topics mentioned above. Please email me if you're interested.
+    <ul>
+      <li>Rob Flood — research assistant</li>
+    </ul>
 
-          <h3 id="title"> alumni </h3>
-          <ul>
-              <li>Rob Flood (Research assistant) </li>
-          </ul>
+  </main>
 
-        </div>
-    </div>
 </body>
 </html>

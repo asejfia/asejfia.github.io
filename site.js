@@ -33,6 +33,11 @@ var LINKS = [
 
 /* --------------------------------------------- EDIT ME: news (newest first) */
 var NEWS = [
+     {
+    date: "September 2026",
+    text: 'Gave a primer talk at the <a href="https://cybersecurity-research.be/summer-school-on-security-privacy-in-the-age-of-ai-2026/">Summer School on Security and Privacy in the Age of AIi 2026</a>, ' +
+          'organized in Leuven, Belgium, on AI for vulnerability detection.'
+  },
   {
     date: "July 2026",
     text: 'Gave a keynote at the <a href="https://demessai.github.io/">DeMeSSAI\'26 Workshop</a>, ' +

@@ -44,9 +44,15 @@ var NEWS = [
           'co-located with Euro S&amp;P, on the importance of data for vulnerability detection.'
   },
   {
-    date: "June 2026",
-    text: 'Awarded an <a href="https://www.amazon.science/research-awards/latest-news/fall-2025-amazon-research-awards-recipients-announced">Amazon Research Award</a>.'
+    date: "May 2026",
+    text: 'Paper accepted at ESEM. Congratulations to Vinicius, the leading author.'
   },
+        {
+    date: "September 2026",
+    text: 'Gave a primer talk at the <a href="https://cybersecurity-research.be/summer-school-on-security-privacy-in-the-age-of-ai-2026/">Summer School on Security and Privacy in the Age of AIi 2026</a>, ' +
+          'organized in Leuven, Belgium, on AI for vulnerability detection.'
+  },
+   
   {
     date: "October 2025",
     text: 'Awarded a <a href="https://informatics.ed.ac.uk/news/latest-news/dr-adriana-sejfia-awarded-royal-academy-of-engineering-research-fellowship">Royal Academy of Engineering Research Fellowship</a>.'

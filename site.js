@@ -33,6 +33,10 @@ var LINKS = [
 
 /* --------------------------------------------- EDIT ME: news (newest first) */
 var NEWS = [
+        {
+    date: "December 2026",
+    text: 'Paper on automated vulnerability localization given third-party bug reports accepted at SANER\'27. Congratulations to Mingsheng, the lead author!'
+  },
      {
     date: "September 2026",
     text: 'Gave a primer talk at the <a href="https://cybersecurity-research.be/summer-school-on-security-privacy-in-the-age-of-ai-2026/">Summer School on Security and Privacy in the Age of AIi 2026</a>, ' +
@@ -45,7 +49,7 @@ var NEWS = [
   },
   {
     date: "May 2026",
-    text: 'Paper accepted at ESEM. Congratulations to Vinicius, the leading author.'
+    text: 'Paper accepted at ESEM. Congratulations to Vinicius, the lead author.'
   },
         {
     date: "September 2026",
